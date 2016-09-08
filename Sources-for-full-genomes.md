@@ -1,4 +1,4 @@
-Using assembly_summary_refseq.txt from [here]\n(ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/assembly_summary_refseq.txt), I _grepped_ all the Bacteroides fragilis, by running:
+Using assembly_summary_refseq.txt from [here](ftp://ftp.ncbi.nlm.nih.gov/genomes/refseq/assembly_summary_refseq.txt), I _grepped_ all the Bacteroides fragilis, by running:\n
 `grep 'Bacteroides fragilis' assembly_summary_refseq.txt > BfragRefseqAssemblies.txt`
 To create a list of ftp addresses for download I used:
 `cut -f 20 BfragRefseqAssemblies.txt > BfragRefseqAssembliesFTP.txt`
