@@ -8,6 +8,6 @@ To create a list of ftp addresses for download I used:
 
 I then used:
 
-``for file in `cat BfragRefseqAssembliesFTP.txt\`;do wget $file``
+``for file in `cat BfragRefseqAssembliesFTP.txt`;do wget $file``
 
 After downloading all genomes I went throught the Pan-genome workflow.
